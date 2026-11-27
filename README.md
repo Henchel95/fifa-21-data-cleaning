@@ -131,11 +131,3 @@ else Number.From([Hits])
 4. **Choose a type by meaning.** A year is a whole number, a full day-month-year is a date.
 5. **Missing is not zero.** `€0` here means no data, so it is stored as `null`.
 
-## Next steps
-
-- Define analysis questions and build a Power BI dashboard on the cleaned data.
-
-
-## Data source
-
-FIFA 21 messy raw dataset on Kaggle.
