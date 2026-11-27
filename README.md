@@ -134,8 +134,8 @@ else Number.From([Hits])
 ## Next steps
 
 - Define analysis questions and build a Power BI dashboard on the cleaned data.
-- Repeat the cleaning in Python (pandas) and SQL to compare approaches.
+
 
 ## Data source
 
-FIFA 21 messy raw dataset on Kaggle. Check the dataset page for its licence before reusing the data.
+FIFA 21 messy raw dataset on Kaggle.
