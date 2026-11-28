@@ -130,4 +130,10 @@ else Number.From([Hits])
 3. **One unit per column**, and say which unit in the column name.
 4. **Choose a type by meaning.** A year is a whole number, a full day-month-year is a date.
 5. **Missing is not zero.** `€0` here means no data, so it is stored as `null`.
+<img width="1358" height="870" alt="fifa pg1" src="https://github.com/user-attachments/assets/cd59a43a-deaa-4d25-aada-94410cdab832" />
+<img width="1333" height="770" alt="fifa pg2" src="https://github.com/user-attachments/assets/f708540d-59e0-4166-876d-50eec41794ca" />
+<img width="1285" height="759" alt="fifa pg3" src="https://github.com/user-attachments/assets/b62776cd-91ba-481d-9fed-77a2d20017fd" />
+
+
+
 
